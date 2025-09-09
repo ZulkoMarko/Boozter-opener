@@ -1,0 +1,22 @@
+body {
+  text-align: center;
+}
+
+.card img {
+  margin-top: 10px;
+}
+#kuca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#booster {
+  width: 20%;
+  height: 30%;
+}
+#album {
+  border: 2px solid;
+}
+#album-icon {
+  margin-left: 80%;
+}
